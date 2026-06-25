@@ -1,0 +1,10 @@
+Initial commit: Food delivery website setup
+Add responsive homepage design
+Implement restaurant listing and menu pages
+Add user authentication system
+Integrate shopping cart and checkout
+Add order tracking functionality
+Implement admin dashboard
+Optimize website performance and UI
+Fix bugs and improve user experience
+Launch v1.0 food delivery platform
